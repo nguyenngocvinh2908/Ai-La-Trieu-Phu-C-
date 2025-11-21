@@ -1,0 +1,10 @@
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\bin\Debug\AiLaTrieuPhu.exe.config
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\bin\Debug\AiLaTrieuPhu.exe
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\bin\Debug\AiLaTrieuPhu.pdb
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.csproj.AssemblyReference.cache
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.Form1.resources
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.Properties.Resources.resources
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.csproj.GenerateResource.cache
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.csproj.CoreCompileInputs.cache
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.exe
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.pdb
