@@ -8,3 +8,10 @@ C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.csproj.GenerateRes
 C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.csproj.CoreCompileInputs.cache
 C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.exe
 C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.pdb
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\bin\Debug\Interop.WMPLib.dll
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\bin\Debug\AxInterop.WMPLib.dll
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\Interop.WMPLib.dll
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AxInterop.WMPLib.dll
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.csproj.ResolveComReference.cache
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.Form2.resources
+C:\C#Winform\AiLaTrieuPhu\AiLaTrieuPhu\obj\Debug\AiLaTrieuPhu.FormHighScore.resources

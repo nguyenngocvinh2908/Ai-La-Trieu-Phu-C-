@@ -10,7 +10,7 @@ namespace AiLaTrieuPhu.DTO
         public string DapAnB { get; set; }
         public string DapAnC { get; set; }
         public string DapAnD { get; set; }
-        public string DapAnDung { get; set; }
-        public int CapDo { get; set; } // CapDo SQL: 1, 2, hoặc 3
+        public string DapAnDung { get; set; } // Chỉ chứa 'A', 'B', 'C', hoặc 'D'
+        public int CapDo { get; set; }
     }
 }

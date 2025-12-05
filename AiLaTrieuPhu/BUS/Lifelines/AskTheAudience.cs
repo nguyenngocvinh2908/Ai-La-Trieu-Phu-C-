@@ -17,36 +17,43 @@ namespace AiLaTrieuPhu.BUS.Lifelines
                 {"A", 0}, {"B", 0}, {"C", 0}, {"D", 0}
             };
 
-            // Logic đơn giản: Đáp án đúng được ưu tiên tỷ lệ cao
             string correct = currentQuestion.DapAnDung;
             Random rand = new Random();
-            int totalPercent = 100;
 
-            // Gán tỷ lệ cho đáp án đúng (ví dụ: 40-70% tùy độ khó)
+            // 1. Gán tỷ lệ cho đáp án đúng (từ 40% đến 70%)
             int correctPercent = rand.Next(40, 71);
             results[correct] = correctPercent;
-            totalPercent -= correctPercent;
+            int remainingPercent = 100 - correctPercent;
 
-            // Phân bổ phần trăm còn lại cho các đáp án sai
+            // 2. Phân bổ phần trăm còn lại cho các đáp án sai
             List<string> wrongOptions = results.Keys.Where(k => k != correct).ToList();
+            wrongOptions = wrongOptions.OrderBy(x => rand.Next()).ToList(); // Xáo trộn
 
-            int remaining = totalPercent;
-            for (int i = 0; i < wrongOptions.Count; i++)
+            int w1 = 0;
+            int w2 = 0;
+            int w3 = 0;
+
+            if (remainingPercent > 0)
             {
-                string option = wrongOptions[i];
-                if (i == wrongOptions.Count - 1)
+                w1 = rand.Next(0, remainingPercent + 1);
+                int tempRemaining = remainingPercent - w1;
+
+                if (tempRemaining > 0)
                 {
-                    results[option] = remaining; // Gán phần còn lại cho đáp án cuối cùng
+                    w2 = rand.Next(0, tempRemaining + 1);
+                    w3 = tempRemaining - w2;
                 }
                 else
                 {
-                    int share = rand.Next(0, remaining + 1);
-                    results[option] = share;
-                    remaining -= share;
+                    w2 = w3 = 0;
                 }
             }
 
-            return results; // Trả về tỷ lệ bình chọn theo đáp án
+            results[wrongOptions[0]] = w1;
+            results[wrongOptions[1]] = w2;
+            results[wrongOptions[2]] = w3;
+
+            return results;
         }
     }
 }

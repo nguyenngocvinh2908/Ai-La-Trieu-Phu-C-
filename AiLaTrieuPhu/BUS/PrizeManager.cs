@@ -4,24 +4,15 @@ namespace AiLaTrieuPhu.BUS
 {
     public static class PrizeManager
     {
+        // Sử dụng kiểu decimal để khớp với Form1.cs
         private static readonly Dictionary<int, decimal> _prizeMap = new Dictionary<int, decimal>()
         {
-            // Level: Prize (Tiền thưởng đạt được khi trả lời đúng câu này)
-            { 1, 200000M },
-            { 2, 400000M },
-            { 3, 600000M },
-            { 4, 1000000M },
+            { 1, 200000M }, { 2, 400000M }, { 3, 600000M }, { 4, 1000000M },
             { 5, 2000000M },    // Mốc An toàn 1
-            { 6, 3000000M },
-            { 7, 6000000M },
-            { 8, 10000000M },
-            { 9, 14000000M },
+            { 6, 3000000M }, { 7, 6000000M }, { 8, 10000000M }, { 9, 14000000M },
             { 10, 22000000M },  // Mốc An toàn 2
-            { 11, 30000000M },
-            { 12, 45000000M },
-            { 13, 65000000M },
-            { 14, 100000000M },
-            { 15, 150000000M }  // Mốc Chiến Thắng Tuyệt Đối
+            { 11, 30000000M }, { 12, 45000000M }, { 13, 65000000M },
+            { 14, 100000000M }, { 15, 150000000M } // Mốc Chiến Thắng Tuyệt Đối
         };
 
         public static decimal GetPrizeForLevel(int level)
@@ -33,10 +24,7 @@ namespace AiLaTrieuPhu.BUS
             return 0M;
         }
 
-        /// <summary>
         /// Lấy số tiền người chơi mang về khi thua hoặc dừng cuộc chơi (dựa trên mốc an toàn).
-        /// </summary>
-        /// <param name="lastCorrectLevel">Cấp độ CAO NHẤT đã trả lời đúng (CurrentLevel - 1).</param>
         public static decimal GetFinalPrize(int lastCorrectLevel)
         {
             if (lastCorrectLevel >= 15)
